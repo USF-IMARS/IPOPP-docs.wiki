@@ -84,6 +84,6 @@ yum-metadata-parser==1.1.4
 * IS/retriever “No remote FTP files in dir: ancillary/*
     - This is because nasa recently changed their protocol from http to https. And they did not update their software. Solution in this gist.
     -Could also be that ancillary files are not published yet.
-* Cloud filter : Parameter output_file: /home/ipopp/drl/data/pub/gsfcdata/terra/modis/level2/terra.SST.FILTERED.16047230000.hdf does not exist
+* Cloud filter : Parameter output_file: ~/drl/data/pub/gsfcdata/terra/modis/level2/terra.SST.FILTERED.16047230000.hdf does not exist
     - seadas/gpt has failed. Try again? Use seadas GUI instead?
 

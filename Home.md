@@ -8,6 +8,7 @@ Random, not-yet-curated info can be found below. Private information to go along
 * Satellites: Modis: aqua, terra; VIRS: npp
 * Data is near-real-time. Estimated 4hrs delay. 
 * Final products are: sea surface temperature (sst), ocean color (OC, NFLH), and true-color. View on website [here](http://data.imars.marine.usf.edu/#/modis/pass/1km/sst/gcoos/2017-02-12/2017-02-15).
+* list of relevant abbreviations for reference [here](https://docs.google.com/spreadsheets/d/1rcN2Ay7TS0tPVdj14PRU8uwyfHEUCK5YTgbaSe5ScVo/edit?usp=sharing)
 
 * seadas has window redraw bug observed on lubuntu LXDE ((maybe) CentOS + gnome) | Solution (use joracle java, not openJDK): 
 

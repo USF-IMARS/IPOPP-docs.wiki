@@ -80,12 +80,16 @@ yum-metadata-parser==1.1.4
 * Do not assume that SPAs are independent. Installation of one can affect the others. For instance, installing gbad will break modisl1db.l0l1aqua and you will need to re-copy modisl1db from your original source.
 
 # Troubleshooting
+## Errors:
 * ERROR 2003 (HY000): Can't connect to MySQL server on 'localhost' (111 "Connection refused")
     - May be caused by corrupted database 
     - Eg from ctrl+c in middle of a restart_ipopp.sh (DONT DO THIS)
+
+## Warnings: 
 * IS/retriever “No remote FTP files in dir: ancillary/*
     - This is because nasa recently changed their protocol from http to https. And they did not update their software. Solution in this gist.
     -Could also be that ancillary files are not published yet.
 * Cloud filter : Parameter output_file: ~/drl/data/pub/gsfcdata/terra/modis/level2/terra.SST.FILTERED.16047230000.hdf does not exist
-    - seadas/gpt has failed. Try again? Use seadas GUI instead?
+    - probably missing python dependency
+* "Not the initial granule" - "initial granule" is first file in 30min set of files. This file is used to help process the other files in each 30min chunk.
 

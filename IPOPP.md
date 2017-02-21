@@ -35,43 +35,6 @@ Each Station Directory has these files:
 # SPAs (Science Processing Algorithms)
 * Gmt 
     - program does mercator projection and is old program from U of Hawaii
-* SPA python deps for (gmt, imars, seadas, crefl; aka thing1@2017-02-17) are at most:
-```
-backports.ssl-match-hostname==3.4.0.2
-beautifulsoup4==4.4.1
-bs4==0.0.1
-configobj==4.7.2
-decorator==3.4.0
-DenyHost==2.9
-h5py==2.6.0
-iniparse==0.4
-IPy==0.75
-javapackages==1.0.0
-lxml==3.2.1
-mysql-connector-python==2.2.0
-MySQL-python==1.2.3
-nose==1.3.7
-numpy==1.11.1
-perf==0.1
-policycoreutils-default-encoding==0.1
-pycurl==7.19.0
-pygobject==3.14.0
-pygpgme==0.3
-pyhdf==0.9.0
-pyliblzma==0.5.3
-pypng==0.0.18
-pyudev==0.15
-pyxattr==0.5.1
-requests==2.10.0
-scipy==0.18.1
-seobject==0.1
-sepolicy==1.1
-six==1.10.0
-slip==0.4.0
-slip.dbus==0.4.0
-urlgrabber==3.10
-yum-metadata-parser==1.1.4
-```
 
 ## Debugging SPAs
 * SPA not running? Don't worry, it's probably just failing silently! ;) 
@@ -79,6 +42,7 @@ yum-metadata-parser==1.1.4
     - to re-run a failed marker, open markers.sh and delete the failed marker. It should re-run automatically. 
 * Failed SPA logs go to drl/ncs/stations/<SPA service name>/FAIL*
 * Do not assume that SPAs are independent. Installation of one can affect the others. For instance, installing gbad will break modisl1db.l0l1aqua and you will need to re-copy modisl1db from your original source.
+* SPA stopped @ `Object found in pool: DSM = gov.nasa.gsfc.nisgs.dsm.DSM@1a327280` in console? This means it is waiting for prerequisite product(s). 
 
 # Troubleshooting
 ## Errors:

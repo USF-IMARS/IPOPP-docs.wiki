@@ -76,6 +76,7 @@ yum-metadata-parser==1.1.4
 ## Debugging SPAs
 * `drl/ncs/stations/<SPA service name>/jsw/bin/wrapper.sh console` useful for debugging SPAs or `start`ing a particular SPA
 * Failed SPA logs go to drl/ncs/stations/<SPA service name>/FAIL*
+* Do not assume that SPAs are independent. Installation of one can affect the others. For instance, installing gbad will break modisl1db.l0l1aqua and you will need to re-copy modisl1db from your original source.
 
 # Troubleshooting
 * ERROR 2003 (HY000): Can't connect to MySQL server on 'localhost' (111 "Connection refused")

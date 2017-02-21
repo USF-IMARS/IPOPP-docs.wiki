@@ -12,7 +12,7 @@ IPOPP controls the main satellite image processing pipeline.
 * ~/drl/ncs/configs/default_config.file
 
 ## IPOPP Dashboard
-* Layout is defined by ~drl/nsls/config/processing_monitor.xml (IMARS layout is @ IMARS-docs/processing_monitor.xml)
+* Layout is defined by ~drl/nsls/config/processingMonitor.xml (IMARS layout is @ IMARS-docs/processingMonitor.xml)
 
 # Data
 * Default values below can be changed in the IPOPP dataflow config: ~/drl/site.properties

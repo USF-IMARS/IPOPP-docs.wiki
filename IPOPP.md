@@ -39,6 +39,7 @@ Each Station Directory has these files:
 ## Debugging SPAs
 * SPA not running? Don't worry, it's probably just failing silently! ;) 
 * `drl/ncs/stations/<SPA service name>/jsw/bin/wrapper.sh console` useful for debugging SPAs or `start`ing a particular SPA. 
+    - from the console copy any commands from `cmd = <COMMAND_IS_HERE>` and paste them into shell to look for errors.  
     - to re-run a failed marker, open markers.sh and delete the failed marker. It should re-run automatically. 
 * Failed SPA logs go to drl/ncs/stations/<SPA service name>/FAIL*
 * Do not assume that SPAs are independent. Installation of one can affect the others. For instance, installing gbad will break modisl1db.l0l1aqua and you will need to re-copy modisl1db from your original source.

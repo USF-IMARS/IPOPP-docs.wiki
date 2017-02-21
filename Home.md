@@ -1,1 +1,24 @@
 Welcome to the IMARS-docs wiki!
+
+Random, not-yet-curated info can be found below. Private information to go along with this wiki is in [this google doc](https://docs.google.com/a/mail.usf.edu/document/d/1gwyDAsl8FeMI31cKKY84RnHWKqikDdsySqL7ylRRK_8/edit?usp=sharing).  
+
+
+# General info:
+* Sensors we're using : Modis & viirs 
+* Satellites: Modis: aqua, terra; VIRS: npp
+* Data is near-real-time. Estimated 4hrs delay. 
+* Final products are: sea surface temperature (sst), ocean color (OC, NFLH), and true-color. View on website [here](http://data.imars.marine.usf.edu/#/modis/pass/1km/sst/gcoos/2017-02-12/2017-02-15).
+
+* seadas has window redraw bug observed on lubuntu LXDE ((maybe) CentOS + gnome) | Solution (use joracle java, not openJDK): 
+
+```
+$ sudo add-apt-repository ppa:webupd8team/java
+$ sudo apt-get update
+$ sudo apt-get install oracle-java8-installer
+$ sudo apt-get install oracle-java8-set-default
+$ java -version 
+```
+
+* Oc and sst both start from same L0 files
+* Step.esa setup:
+    - wget http://step.esa.int/downloads/5.0/installers/esa-snap_sentinel_unix_5_0.sh

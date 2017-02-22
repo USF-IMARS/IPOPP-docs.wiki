@@ -43,6 +43,7 @@ Each Station Directory has these files:
     - to re-run a failed marker, open markers.sh and delete the failed marker. It should re-run automatically.
         * if it does not, try deleting the last initial granule (last :00 or :30 min pass)
 * Failed SPA logs go to drl/ncs/stations/<SPA service name>/FAIL*
+    - use `grep -R '' ~/drl/ncs/stations/<SERVICENAME>/FAIL*` to list all lines in all files in fail dir.
 * Do not assume that SPAs are independent. Installation of one can affect the others. For instance, installing gbad will break modisl1db.l0l1aqua and you will need to re-copy modisl1db from your original source.
 * SPA stopped @ `Object found in pool: DSM = gov.nasa.gsfc.nisgs.dsm.DSM@1a327280` in console? This means it is waiting for prerequisite product(s). 
 
@@ -57,6 +58,11 @@ Each Station Directory has these files:
     - or symlink to standalone ipopp mysql
         * `sudo mkdir /var/run/mysqld`
         * `sudo ln -s /home/<USERNAME>/drl/standalone/mysql.sock /var/run/mysqld/mysqld.sock`
+* error not uncovered by running commands from `wrapper.sh console`, but `Method invocation returned error` in nsls console, and `ncs/stations/<station>/FAIL*/mosaic_errfile` contains `cannot create /.install4j: Permission denied`
+    - `sudo touch /.install4j`
+    - `sudo chown <USERNAME> /.install4j`
+    - `sudo chmod 644 /.install4j`
+
 
 # Troubleshooting
 ## Errors:

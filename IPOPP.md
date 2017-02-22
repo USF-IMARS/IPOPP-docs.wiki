@@ -45,7 +45,8 @@ Each Station Directory has these files:
 * Failed SPA logs go to drl/ncs/stations/<SPA service name>/FAIL*
     - use `grep -R '' ~/drl/ncs/stations/<SERVICENAME>/FAIL*` to list all lines in all files in fail dir.
 * Do not assume that SPAs are independent. Installation of one can affect the others. For instance, installing gbad will break modisl1db.l0l1aqua and you will need to re-copy modisl1db from your original source.
-* SPA stopped @ `Object found in pool: DSM = gov.nasa.gsfc.nisgs.dsm.DSM@1a327280` in console? This means it is waiting for prerequisite product(s). 
+* SPA stopped @ `Object found in pool: DSM = gov.nasa.gsfc.nisgs.dsm.DSM@1a327280` in console? This means it is waiting for prerequisite product(s). Working as intended.
+* Trouble interacting with the database? eg: `NCS Error Exception  Command Error` when storing products. Check database logs (must be root) `USE mysql; SELECT * FROM general_log ORDER BY event_time DESC;` to find the time around your error. 
 
 ## modis_mapping_sst
 * `ImportError: libmysqlclient.so.18: cannot open shared object file: No such file or directory`

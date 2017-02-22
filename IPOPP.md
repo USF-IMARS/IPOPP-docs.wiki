@@ -47,6 +47,7 @@ Each Station Directory has these files:
 * Do not assume that SPAs are independent. Installation of one can affect the others. For instance, installing gbad will break modisl1db.l0l1aqua and you will need to re-copy modisl1db from your original source.
 * SPA stopped @ `Object found in pool: DSM = gov.nasa.gsfc.nisgs.dsm.DSM@1a327280` in console? This means it is waiting for prerequisite product(s). Working as intended.
 * Trouble interacting with the database? eg: `NCS Error Exception  Command Error` when storing products. Check database logs (must be root) `USE mysql; SELECT * FROM general_log ORDER BY event_time DESC;` to find the time around your error. 
+    - special case of this is `INSERT INTO MappedProducts...` error. Observed with `modis_mercator_sst`. To fix this use `IMARS-docs/createMappedProducts.mysql` to create the MappedProducts table.
 * SPA shows as `OFF` in dashboard, but is actually running. 
     - this can happen when SPA runs very quickly; it is not a problem.
     - observed on gmt/modis_mercator_sst, (imars) modis_cloud_filter

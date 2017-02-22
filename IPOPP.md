@@ -59,6 +59,7 @@ Each Station Directory has these files:
         * `sudo mkdir /var/run/mysqld`
         * `sudo ln -s /home/<USERNAME>/drl/standalone/mysql.sock /var/run/mysqld/mysqld.sock`
 * error not uncovered by running commands from `wrapper.sh console`, but `Method invocation returned error` in nsls console, and `ncs/stations/<station>/FAIL*/mosaic_errfile` contains `cannot create /.install4j: Permission denied`
+    - `/.install4j` is not a breaking error, but to resolve it do:
     - `sudo touch /.install4j`
     - `sudo chown <USERNAME> /.install4j`
     - `sudo chmod 644 /.install4j`

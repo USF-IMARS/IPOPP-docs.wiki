@@ -48,6 +48,7 @@ Each Station Directory has these files:
 * SPA stopped @ `Object found in pool: DSM = gov.nasa.gsfc.nisgs.dsm.DSM@1a327280` in console? This means it is waiting for prerequisite product(s). Working as intended.
 * Trouble interacting with the database? eg: `NCS Error Exception  Command Error` when storing products. Check database logs (must be root) `USE mysql; SELECT * FROM general_log ORDER BY event_time DESC;` to find the time around your error. 
     - special case of this is `INSERT INTO MappedProducts...` error. Observed with `modis_mercator_sst`. To fix this use `IMARS-docs/createMappedProducts.mysql` to create the MappedProducts table.
+        * As far as I can tell, this traces back to `SELECT Products.id,Products.subproduct FROM Products...` in  `dsm.jar/GCDatabase.class`
 * SPA shows as `OFF` in dashboard, but is actually running. 
     - this can happen when SPA runs very quickly; it is not a problem.
     - observed on gmt/modis_mercator_sst, (imars) modis_cloud_filter

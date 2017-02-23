@@ -37,7 +37,8 @@ Each Station Directory has these files:
     - program does mercator projection and is old program from U of Hawaii
 
 ## Debugging SPAs
-* SPA not running? Don't worry, it's probably just failing silently! ;) 
+* SPA not running? Don't worry, it's probably just failing silently! ;)
+* also see Appendix H of IPOPP Users Guide (v2.5) "Diagnosing and Recovering from IPOPP Operational Errors"
 * `drl/ncs/stations/<SPA service name>/jsw/bin/wrapper.sh console` useful for debugging SPAs or `start`ing a particular SPA. 
     - from the console copy any commands from `cmd = <COMMAND_IS_HERE>` and paste them into shell to look for errors.  
     - to re-run a failed marker, open markers.sh and delete the failed marker. It should re-run automatically.

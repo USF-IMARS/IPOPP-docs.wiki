@@ -6,7 +6,7 @@ There are three levels of tests within the IPOPP setup.
     1. tests a single "unit" of code 
     2. triggered whenever a change is committed 
     3. uses Travis CI 
-2. Station Level (one set per station)
+2. Algorithm Level (one set per station algorithm (multiple algorithms per station))
     1. tests an entire IPOPP station, starting with test input data and checking against expected output. (eg L0->L1). 
     2. run on an *ad hoc* basis
     3. uses python3's "nose" module.

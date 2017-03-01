@@ -14,6 +14,14 @@ IPOPP controls the main satellite image processing pipeline.
 ## IPOPP Dashboard
 * Layout is defined by ~drl/nsls/config/processingMonitor.xml (IMARS layout is @ IMARS-docs/processingMonitor.xml)
 
+## MarkerManager (`~drl/dsm/gui-scripts/markers.sh)
+ * shows markers which have been reserved. 
+ * only shows one productType per station. If a station reserves multiple they will be hidden.
+ * e.g. : `oc_png` produces both `imars.%.chlor_a.mapped.png` and `imars.%.nflh.mapped.png`, `img_publisher` tries to reserve them both, but only shows `imars.%.chlor_a.mapped.png` in MarkerManager
+
+## PassManager (`~drl/dsm/gui-scripts/passmanager.sh`)
+ * 
+
 # Data
 * Default values below can be changed in the IPOPP dataflow config: ~/drl/site.properties
 * IPOPP default data output is something like:

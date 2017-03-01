@@ -4,22 +4,26 @@ IPOPP controls the main satellite image processing pipeline.
 
 # Tools
 ## SLS console
-* ~/drl/nsls/bin/nsls_console.sh
+`~/drl/nsls/bin/nsls_console.sh localhost:3500`
 * Click box on left of error to show details.
 
 ## services.sh
+`~/drl/tools/services.sh`
 * [ stop || start || restart] services
 * ~/drl/ncs/configs/default_config.file
 
 ## IPOPP Dashboard
+`~/drl/tools/dashboard.sh`
 * Layout is defined by ~drl/nsls/config/processingMonitor.xml (IMARS layout is @ IMARS-docs/processingMonitor.xml)
 
-## MarkerManager (`~drl/dsm/gui-scripts/markers.sh)
+## MarkerManager 
+`~drl/dsm/gui-scripts/markers.sh`
  * shows markers which have been reserved. 
  * only shows one productType per station. If a station reserves multiple they will be hidden.
  * e.g. : `oc_png` produces both `imars.%.chlor_a.mapped.png` and `imars.%.nflh.mapped.png`, `img_publisher` tries to reserve them both, but only shows `imars.%.chlor_a.mapped.png` in MarkerManager
 
-## PassManager (`~drl/dsm/gui-scripts/passmanager.sh`)
+## PassManager
+ `~drl/dsm/gui-scripts/passmanager.sh`
  * 
 
 # Data

@@ -17,7 +17,10 @@ IPOPP controls the main satellite image processing pipeline.
 # Data
 * Default values below can be changed in the IPOPP dataflow config: ~/drl/site.properties
 * IPOPP default data output is something like:
-    - ~/drl/data/pub/gsfcdata/terra/modis/level1
+    - ~/drl/data/pub/gsfcdata/*
+        * Level 0-2. Level 0 is what we take in, 1 & 2 are intermediate products.
+    - ~/drl/data/pub/data/*
+        * Level 3 (final product) 
 * IPOPP default Ingest data dir is 
     - ~/drl/data/dsm/nisfes_data
 * Old default IPOPP port was 3306 (mysql std), new one: 3666

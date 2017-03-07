@@ -1,6 +1,6 @@
 IPOPP controls the main satellite image processing pipeline.
 
-* IMARS-docs/ipopp_monitors.sh contains a list of important ipopp scripts.
+* ipopp-installer/ipopp_monitors.sh contains a list of important ipopp scripts.
 
 # Tools
 ## SLS console
@@ -14,7 +14,7 @@ IPOPP controls the main satellite image processing pipeline.
 
 ## IPOPP Dashboard
 `~/drl/tools/dashboard.sh`
-* Layout is defined by ~drl/nsls/config/processingMonitor.xml (IMARS layout is @ IMARS-docs/processingMonitor.xml)
+* Layout is defined by ~drl/nsls/config/processingMonitor.xml (IMARS layout is @ ipopp-installer/processingMonitor.xml)
 
 ## MarkerManager 
 `~drl/dsm/gui-scripts/markers.sh`

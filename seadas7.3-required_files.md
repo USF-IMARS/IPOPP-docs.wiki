@@ -20,7 +20,7 @@ To start:
 /drl/SPA/seadas7.3/wrapper/sst/installation.xml
 
 modis_mercator_sst:
-/home/ipopp/drl/SPA/gmt/algorithm/imars_bin/check_coverage.py
-/home/ipopp/drl/SPA/seadas7.3/algorithm/run/bin3/linux/hdp
-/home/ipopp/drl/SPA/seadas7.3/algorithm/run/bin3/linux/ncdump_hdf
+/drl/SPA/gmt/algorithm/imars_bin/check_coverage.py
+/drl/SPA/seadas7.3/algorithm/run/bin3/linux/hdp
+/drl/SPA/seadas7.3/algorithm/run/bin3/linux/ncdump_hdf
 

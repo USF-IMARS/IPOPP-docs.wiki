@@ -2,18 +2,6 @@
 
 See also docs at `~/drl/ncs/doc`.
 
-## Station files:
-Files defining a station (generally) reside within the `/SPA/my-spa-name/station/` directory. The name of the subdirectory should match the name of the station. Within this directory are the files:
-
-1. `station.cfgfile` - file which defines the behavior of the station 
-2. `station.cfgfile.xml` - ???
-
-## Substation Programs:
-Within the `/SPA/my-spa-name/wrapper/` directory reside programs that are used by the stations. Files in a program dir are:
-
-1. `generic.xml` - describes algorithm(s?) (like a prototype)
-2. `installation.xml` - defines algorithm(s?), specifying their description (usually `generic.xml`) and  executable file(s?).
-
 ## Commands Not found in the Reference 
 
 ### Ncs_copy

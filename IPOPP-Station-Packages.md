@@ -6,6 +6,8 @@ An SPA **Station** refers to the individual stations that are found in `~/drl/nc
 
 **Sub-station Programs** are programs that can be called from within **Stations'** `.cfgfile` using `InitAlgorithm` to load the **Sub-station program** `installation.xml`.
 
+For a visual summary see `IMARS-docs/IPOPP-station-flow-overview.png`
+
 ## General Station Directory Structure 
 ```
 |- README.md (or similar)

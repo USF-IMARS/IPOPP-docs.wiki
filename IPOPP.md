@@ -18,7 +18,7 @@ IPOPP controls the main satellite image processing pipeline.
 
 ## MarkerManager 
 `~drl/dsm/gui-scripts/markers.sh`
- * shows markers which have been reserved. IE what existing products have been claimed for processing.
+ * shows markers which have been reserved. IE what existing products have been marked for processing.
  * only shows one productType per station. If a station reserves multiple they will be hidden.
  * e.g. : `oc_png` produces both `imars.%.chlor_a.mapped.png` and `imars.%.nflh.mapped.png`, `img_publisher` tries to reserve them both, but only shows `imars.%.chlor_a.mapped.png` in MarkerManager
 

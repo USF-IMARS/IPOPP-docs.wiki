@@ -1,10 +1,10 @@
 These terms are subject to change in order to better comply with existing docs, but here is what I'm using for now:
 
-**SPAs** aka **Station Packages** is a term referring to the collections of **Stations** found in the `~/drl/SPA/` directory. 
+**SPAs** AKA **Station Packages** is a term referring to the collections of **Stations** found in the `~/drl/SPA/` directory. 
 
-An SPA **Station** refers to the individual stations that are found in `~/drl/ncs/stations/` upon installation of a **SPA**. **Stations** are generally placed in the `station` directory within a **SPA**.
+An SPA **Station** refers to the individual stations that are found in `~/drl/ncs/stations/` upon installation of a **SPA**. **Stations** are generally placed in the `/station/` directory within a **SPA**.
 
-**Sub-station Programs** are programs that can be called from within **Stations'** `.cfgfile` using `InitAlgorithm` to load the **Sub-station program** `installation.xml`.
+**Sub-station Programs** AKA **Algorithms*** are programs that can be called from within **Stations'** `.cfgfile` using `InitAlgorithm` to load the **Sub-station program** `installation.xml`. They are formally defined (in xml) in the **SPA**'s `wrapper` directory, with **algorithm** code in the `/algorithm/` directory within the **SPA**.
 
 For a visual summary see `IMARS-docs/IPOPP-station-flow-overview.png`
 

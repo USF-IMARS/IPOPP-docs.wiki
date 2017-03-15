@@ -10,7 +10,7 @@ For a visual summary see `IMARS-docs/IPOPP-station-flow-overview.png`
 
 ## SPA Directory Structure 
 ```
-|- README.md (or similar)
+|- README.md
 |- algorithm (algorithm code)
 |    |-- docs
 |    |-- run
@@ -18,15 +18,13 @@ For a visual summary see `IMARS-docs/IPOPP-station-flow-overview.png`
 |        |-- data
 |        |-- scripts
 |        |-- var
-|- ancillary
-|- ancillary_test
-|- station
+|- station (station definitions)
 |     |-- Station1name
 |         |--- station.cfgfile
 |     |-- Station2name
 |         |--- ... (see above)
 |     |-- ...
-|- wrapper
+|- wrapper (algorithm definitions)
 |     |-- substationProgram1name
 |         |--- generic.xml
 |         |--- installation.xml
@@ -37,13 +35,6 @@ For a visual summary see `IMARS-docs/IPOPP-station-flow-overview.png`
 |     |-- lib (duplicate)
 |- NISGSinstall.xml 
 |- NISGSinstall.sh (duplicate)
-|- testdata
-|    |-- input
-|        |--- ...
-|    |-- output
-|        |--- ...
-|- testscripts
-|    |-- ... 
 ```
 
 

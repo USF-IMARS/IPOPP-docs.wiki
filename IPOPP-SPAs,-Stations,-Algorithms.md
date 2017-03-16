@@ -20,17 +20,17 @@ For a visual summary see `IMARS-docs/IPOPP-station-flow-overview.png`
 |        |-- var
 |- station (station definitions)
 |     |-- Station1name
-|         |--- station.cfgfile
+|     |   |--- station.cfgfile
 |     |-- Station2name
-|         |--- ... (see above)
+|     |   |--- ... (see above)
 |     |-- ...
 |- wrapper (algorithm definitions)
 |     |-- substationProgram1name
-|         |--- generic.xml
-|         |--- installation.xml
-|         |--- run (duplicate)
+|     |   |--- generic.xml
+|     |   |--- installation.xml
+|     |   |--- run (duplicate)
 |     |-- substationProgram2name
-|         |--- ... (see above)
+|     |   |--- ... (see above)
 |     |-- ...
 |     |-- lib (duplicate)
 |- NISGSinstall.xml 

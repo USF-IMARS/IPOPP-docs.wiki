@@ -1,4 +1,4 @@
-# NISGS Control System
+# NISGS Control System (NCS)
 
 See also docs at `~/drl/ncs/doc`.
 

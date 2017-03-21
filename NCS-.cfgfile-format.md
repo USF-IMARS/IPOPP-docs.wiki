@@ -28,6 +28,12 @@ Examples:
 <Ncs_copy copy="drl.{sat}.modis.mxd02qkm" source="modis.mxd02qkm"/>
 ```
 
+### Breakpoint
+Setting a breakpoint is as easy as crashing the whole thing! ;)
+```xml
+    <Ncs_log text="{any_undefined_variable_name_here}"/>
+```
+
 ## Useful Station Information in the .cfgfile
 
 ```xml

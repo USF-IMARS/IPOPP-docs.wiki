@@ -1,7 +1,7 @@
 # Workflow
 
 1. modify post-install SPA Station .cfgfile in `~/drl/ncs/stations/{stationName}/` (to avoid affecting other servers using shared SPA dir)
-2. test manually
+2. restart station to test manually
 3. `cp ~/drl/ncs/stations/{stationName}/station.cfgfile ~/drl/SPA/{SPAName}/station/{stationName}/.` (!this modifies file in shared SPA dir!)
 4. check SPA test suite passes
 5. `git commit` changes

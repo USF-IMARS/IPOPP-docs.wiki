@@ -39,6 +39,8 @@ IPOPP controls the main satellite image processing pipeline.
 * can access db using:
     - mysql -P 3666 -u <USERNAME>
 * Useful db management scripts are in ~/drl/dsm/database
+* uses standalone mysql database in `~/drl/standalone`
+    - cnf @ `~/drl/standalone/mysql.cnf`
 
 # Stations
 Each Station Directory has these files:

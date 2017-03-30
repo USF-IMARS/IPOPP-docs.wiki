@@ -23,3 +23,5 @@ $ java -version
 * Oc and sst both start from same L0 files
 * Step.esa setup:
     - wget http://step.esa.int/downloads/5.0/installers/esa-snap_sentinel_unix_5_0.sh
+
+* "initial granule" is any granule without a granule in the 5min before (for more see imars_bin/querydb.py)

@@ -1,4 +1,4 @@
-Random, not-yet-curated info can be found below. Sensitive information to go along with this wiki is in [this google doc](https://docs.google.com/a/mail.usf.edu/document/d/1gwyDAsl8FeMI31cKKY84RnHWKqikDdsySqL7ylRRK_8/edit?usp=sharing).  
+Sensitive information (for IMaRS members only) to go along with this wiki is in [this google doc](https://docs.google.com/a/mail.usf.edu/document/d/1gwyDAsl8FeMI31cKKY84RnHWKqikDdsySqL7ylRRK_8/edit?usp=sharing). If you have a question/concern, open an issue in [the issue tracker](https://github.com/USF-IMARS/IPOPP-docs/issues).
 
 
 # General info:
@@ -7,6 +7,8 @@ Random, not-yet-curated info can be found below. Sensitive information to go alo
 * Data is near-real-time. Estimated 4hrs delay. 
 * Final products are: sea surface temperature (sst), ocean color (OC, NFLH), and true-color. View on website [here](http://data.imars.marine.usf.edu/#/modis/pass/1km/sst/gcoos/2017-02-12/2017-02-15).
 * list of relevant abbreviations for reference [here](https://docs.google.com/spreadsheets/d/1rcN2Ay7TS0tPVdj14PRU8uwyfHEUCK5YTgbaSe5ScVo/edit?usp=sharing)
+
+# Random, not-yet-placed tidbits:
 
 * seadas has window redraw bug observed on lubuntu LXDE ((maybe) CentOS + gnome) | Solution (use joracle java, not openJDK): 
 

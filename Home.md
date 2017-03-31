@@ -1,6 +1,4 @@
-Welcome to the IMARS-docs wiki!
-
-Random, not-yet-curated info can be found below. Private information to go along with this wiki is in [this google doc](https://docs.google.com/a/mail.usf.edu/document/d/1gwyDAsl8FeMI31cKKY84RnHWKqikDdsySqL7ylRRK_8/edit?usp=sharing).  
+Random, not-yet-curated info can be found below. Sensitive information to go along with this wiki is in [this google doc](https://docs.google.com/a/mail.usf.edu/document/d/1gwyDAsl8FeMI31cKKY84RnHWKqikDdsySqL7ylRRK_8/edit?usp=sharing).  
 
 
 # General info:

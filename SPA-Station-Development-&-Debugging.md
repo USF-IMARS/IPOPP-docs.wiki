@@ -10,6 +10,7 @@
 
 # Debugging SPAs
 * SPA not running? Don't worry, it's probably just failing silently! ;)
+* locate all extant FAIL logs: `find /home/ipopp/drl/ncs/stations/* -name *FAIL*`
 * also see Appendix H of IPOPP Users Guide (v2.5) "Diagnosing and Recovering from IPOPP Operational Errors"
 * `drl/ncs/stations/<SPA service name>/jsw/bin/wrapper.sh console` useful for debugging SPAs or `start`ing a particular SPA. 
     - from the console copy any commands from `cmd = <COMMAND_IS_HERE>` and paste them into shell to look for errors.  
